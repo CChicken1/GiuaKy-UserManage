@@ -1,0 +1,23 @@
+@"
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+
+# Build
+build/
+web-build/
+
+# Environment
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+"@ > .gitignore
